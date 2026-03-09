@@ -1,0 +1,41 @@
+**amazing-scraper**
+
+***
+
+# amazing-scraper
+
+## Classes
+
+- [ScraperError](classes/ScraperError.md)
+
+## Interfaces
+
+- [AmazonCouponScraper](interfaces/AmazonCouponScraper.md)
+- [CouponInfo](interfaces/CouponInfo.md)
+- [CouponMetadata](interfaces/CouponMetadata.md)
+- [CouponResult](interfaces/CouponResult.md)
+- [DelayConfig](interfaces/DelayConfig.md)
+- [FetchPreSalesOptions](interfaces/FetchPreSalesOptions.md)
+- [FetchPreSalesResult](interfaces/FetchPreSalesResult.md)
+- [HttpClient](interfaces/HttpClient.md)
+- [HttpResponse](interfaces/HttpResponse.md)
+- [Logger](interfaces/Logger.md)
+- [PaginationLimits](interfaces/PaginationLimits.md)
+- [Product](interfaces/Product.md)
+- [ProductPage](interfaces/ProductPage.md)
+- [RetryContext](interfaces/RetryContext.md)
+- [RetryDecision](interfaces/RetryDecision.md)
+- [RetryPolicy](interfaces/RetryPolicy.md)
+- [ScraperErrorOptions](interfaces/ScraperErrorOptions.md)
+- [ScraperOptions](interfaces/ScraperOptions.md)
+- [UserAgentProvider](interfaces/UserAgentProvider.md)
+
+## Type Aliases
+
+- [ExtractCouponProductsResult](type-aliases/ExtractCouponProductsResult.md)
+- [RetryErrorType](type-aliases/RetryErrorType.md)
+- [ScraperErrorCode](type-aliases/ScraperErrorCode.md)
+
+## Functions
+
+- [createScraper](functions/createScraper.md)
