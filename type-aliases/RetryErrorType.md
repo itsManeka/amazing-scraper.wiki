@@ -8,4 +8,4 @@
 
 > **RetryErrorType** = `"network"` \| `"http"` \| `"session"`
 
-Defined in: [src/application/ports/RetryPolicy.ts:1](https://github.com/itsManeka/amazing-scraper/blob/fb89fd816e8ed838cde60d78205b208ddb88b9be/src/application/ports/RetryPolicy.ts#L1)
+Defined in: [src/application/ports/RetryPolicy.ts:1](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/application/ports/RetryPolicy.ts#L1)

@@ -6,7 +6,7 @@
 
 # Interface: RetryPolicy
 
-Defined in: [src/application/ports/RetryPolicy.ts:19](https://github.com/itsManeka/amazing-scraper/blob/fb89fd816e8ed838cde60d78205b208ddb88b9be/src/application/ports/RetryPolicy.ts#L19)
+Defined in: [src/application/ports/RetryPolicy.ts:19](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/application/ports/RetryPolicy.ts#L19)
 
 Port for retry strategy.
 Implementations decide whether a failed request should be retried and how long to wait.
@@ -17,7 +17,7 @@ Implementations decide whether a failed request should be retried and how long t
 
 > **evaluate**(`ctx`): [`RetryDecision`](RetryDecision.md)
 
-Defined in: [src/application/ports/RetryPolicy.ts:20](https://github.com/itsManeka/amazing-scraper/blob/fb89fd816e8ed838cde60d78205b208ddb88b9be/src/application/ports/RetryPolicy.ts#L20)
+Defined in: [src/application/ports/RetryPolicy.ts:20](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/application/ports/RetryPolicy.ts#L20)
 
 #### Parameters
 
