@@ -6,7 +6,7 @@
 
 # Interface: Product
 
-Defined in: [src/domain/entities/Product.ts:4](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L4)
+Defined in: [src/domain/entities/Product.ts:4](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L4)
 
 Represents a product listed under an Amazon coupon promotion.
 
@@ -16,7 +16,7 @@ Represents a product listed under an Amazon coupon promotion.
 
 > **asin**: `string`
 
-Defined in: [src/domain/entities/Product.ts:5](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L5)
+Defined in: [src/domain/entities/Product.ts:5](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L5)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/domain/entities/Product.ts:5](https://github.com/itsManeka/amaz
 
 > **badge**: `string`
 
-Defined in: [src/domain/entities/Product.ts:12](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L12)
+Defined in: [src/domain/entities/Product.ts:12](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L12)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/domain/entities/Product.ts:12](https://github.com/itsManeka/ama
 
 > **originalPrice**: `string`
 
-Defined in: [src/domain/entities/Product.ts:8](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L8)
+Defined in: [src/domain/entities/Product.ts:8](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L8)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/domain/entities/Product.ts:8](https://github.com/itsManeka/amaz
 
 > **price**: `string`
 
-Defined in: [src/domain/entities/Product.ts:7](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L7)
+Defined in: [src/domain/entities/Product.ts:7](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L7)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/domain/entities/Product.ts:7](https://github.com/itsManeka/amaz
 
 > **prime**: `boolean`
 
-Defined in: [src/domain/entities/Product.ts:9](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L9)
+Defined in: [src/domain/entities/Product.ts:9](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L9)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/domain/entities/Product.ts:9](https://github.com/itsManeka/amaz
 
 > **rating**: `number`
 
-Defined in: [src/domain/entities/Product.ts:10](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L10)
+Defined in: [src/domain/entities/Product.ts:10](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L10)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/domain/entities/Product.ts:10](https://github.com/itsManeka/ama
 
 > **reviewCount**: `number`
 
-Defined in: [src/domain/entities/Product.ts:11](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L11)
+Defined in: [src/domain/entities/Product.ts:11](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L11)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/domain/entities/Product.ts:11](https://github.com/itsManeka/ama
 
 > **title**: `string`
 
-Defined in: [src/domain/entities/Product.ts:6](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L6)
+Defined in: [src/domain/entities/Product.ts:6](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L6)
 
 ***
 
@@ -80,4 +80,4 @@ Defined in: [src/domain/entities/Product.ts:6](https://github.com/itsManeka/amaz
 
 > **url**: `string`
 
-Defined in: [src/domain/entities/Product.ts:13](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/domain/entities/Product.ts#L13)
+Defined in: [src/domain/entities/Product.ts:13](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/domain/entities/Product.ts#L13)

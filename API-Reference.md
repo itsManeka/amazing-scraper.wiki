@@ -26,6 +26,7 @@
 - [RetryContext](interfaces/RetryContext.md)
 - [RetryDecision](interfaces/RetryDecision.md)
 - [RetryPolicy](interfaces/RetryPolicy.md)
+- [ScrapedAmazonProduct](interfaces/ScrapedAmazonProduct.md)
 - [ScraperErrorOptions](interfaces/ScraperErrorOptions.md)
 - [ScraperOptions](interfaces/ScraperOptions.md)
 - [UserAgentProvider](interfaces/UserAgentProvider.md)
@@ -39,3 +40,5 @@
 ## Functions
 
 - [createScraper](functions/createScraper.md)
+- [parseAmazonPrice](functions/parseAmazonPrice.md)
+- [toAmazonProduct](functions/toAmazonProduct.md)

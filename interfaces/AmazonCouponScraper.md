@@ -6,7 +6,7 @@
 
 # Interface: AmazonCouponScraper
 
-Defined in: [src/index.ts:49](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/index.ts#L49)
+Defined in: [src/index.ts:50](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/index.ts#L50)
 
 Public scraper interface returned by `createScraper`.
 
@@ -16,7 +16,7 @@ Public scraper interface returned by `createScraper`.
 
 > **extractCouponProducts**(`couponInfo`): `Promise`\<[`CouponResult`](CouponResult.md)\>
 
-Defined in: [src/index.ts:59](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/index.ts#L59)
+Defined in: [src/index.ts:60](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/index.ts#L60)
 
 Extracts all products participating in a coupon promotion.
 Requires `CouponInfo` previously obtained from `fetchProduct`.
@@ -37,7 +37,7 @@ Requires `CouponInfo` previously obtained from `fetchProduct`.
 
 > **fetchPreSales**(`options?`): `Promise`\<[`FetchPreSalesResult`](FetchPreSalesResult.md)\>
 
-Defined in: [src/index.ts:64](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/index.ts#L64)
+Defined in: [src/index.ts:65](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/index.ts#L65)
 
 Fetches pre-sale ASINs from the Amazon HQ & Manga search page.
 Paginates and stops based on page limit or stop-ASIN sentinel.
@@ -58,7 +58,7 @@ Paginates and stops based on page limit or stop-ASIN sentinel.
 
 > **fetchProduct**(`asin`): `Promise`\<[`ProductPage`](ProductPage.md)\>
 
-Defined in: [src/index.ts:54](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/index.ts#L54)
+Defined in: [src/index.ts:55](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/index.ts#L55)
 
 Fetches a single product page and returns its structured data.
 Does not follow coupon links or paginate.

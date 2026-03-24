@@ -6,7 +6,7 @@
 
 # Interface: UserAgentProvider
 
-Defined in: [src/application/ports/UserAgentProvider.ts:5](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/application/ports/UserAgentProvider.ts#L5)
+Defined in: [src/application/ports/UserAgentProvider.ts:5](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/application/ports/UserAgentProvider.ts#L5)
 
 Port for providing User-Agent strings.
 Implementations may rotate, randomize, or return a fixed UA.
@@ -17,7 +17,7 @@ Implementations may rotate, randomize, or return a fixed UA.
 
 > **get**(): `string`
 
-Defined in: [src/application/ports/UserAgentProvider.ts:7](https://github.com/itsManeka/amazing-scraper/blob/ac39c295a0734f292958e4e4674082676e13c601/src/application/ports/UserAgentProvider.ts#L7)
+Defined in: [src/application/ports/UserAgentProvider.ts:7](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/application/ports/UserAgentProvider.ts#L7)
 
 Returns a User-Agent string.
 
