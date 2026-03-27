@@ -6,7 +6,7 @@
 
 # Interface: HttpResponse
 
-Defined in: [src/application/ports/HttpClient.ts:1](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/application/ports/HttpClient.ts#L1)
+Defined in: [src/application/ports/HttpClient.ts:1](https://github.com/itsManeka/amazing-scraper/blob/b7979b163aec813c6aa5092fc7c5b79b5afd9b17/src/application/ports/HttpClient.ts#L1)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/application/ports/HttpClient.ts:1](https://github.com/itsManeka
 
 > **data**: `string`
 
-Defined in: [src/application/ports/HttpClient.ts:3](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/application/ports/HttpClient.ts#L3)
+Defined in: [src/application/ports/HttpClient.ts:3](https://github.com/itsManeka/amazing-scraper/blob/b7979b163aec813c6aa5092fc7c5b79b5afd9b17/src/application/ports/HttpClient.ts#L3)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/application/ports/HttpClient.ts:3](https://github.com/itsManeka
 
 > **status**: `number`
 
-Defined in: [src/application/ports/HttpClient.ts:2](https://github.com/itsManeka/amazing-scraper/blob/81cef573957959b6b20ca17b805c3dc78d2d8cef/src/application/ports/HttpClient.ts#L2)
+Defined in: [src/application/ports/HttpClient.ts:2](https://github.com/itsManeka/amazing-scraper/blob/b7979b163aec813c6aa5092fc7c5b79b5afd9b17/src/application/ports/HttpClient.ts#L2)
