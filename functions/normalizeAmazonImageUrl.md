@@ -8,7 +8,7 @@
 
 > **normalizeAmazonImageUrl**(`url`): `string`
 
-Defined in: [src/infrastructure/parsers/CheerioHtmlParser.ts:14](https://github.com/itsManeka/amazing-scraper/blob/a0db7f787546ae9abc85e45e904c5a1099521ab0/src/infrastructure/parsers/CheerioHtmlParser.ts#L14)
+Defined in: [src/infrastructure/parsers/CheerioHtmlParser.ts:14](https://github.com/itsManeka/amazing-scraper/blob/128b03445bf0c157b30ea0165ac9152e7754708c/src/infrastructure/parsers/CheerioHtmlParser.ts#L14)
 
 Normalises an Amazon product image URL to the `._SL500_` size suffix.
 

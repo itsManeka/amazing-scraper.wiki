@@ -6,7 +6,7 @@
 
 # Interface: ScraperErrorOptions
 
-Defined in: [src/domain/errors/ScraperError.ts:7](https://github.com/itsManeka/amazing-scraper/blob/a0db7f787546ae9abc85e45e904c5a1099521ab0/src/domain/errors/ScraperError.ts#L7)
+Defined in: [src/domain/errors/ScraperError.ts:9](https://github.com/itsManeka/amazing-scraper/blob/128b03445bf0c157b30ea0165ac9152e7754708c/src/domain/errors/ScraperError.ts#L9)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/domain/errors/ScraperError.ts:7](https://github.com/itsManeka/a
 
 > `optional` **retryable**: `boolean`
 
-Defined in: [src/domain/errors/ScraperError.ts:8](https://github.com/itsManeka/amazing-scraper/blob/a0db7f787546ae9abc85e45e904c5a1099521ab0/src/domain/errors/ScraperError.ts#L8)
+Defined in: [src/domain/errors/ScraperError.ts:10](https://github.com/itsManeka/amazing-scraper/blob/128b03445bf0c157b30ea0165ac9152e7754708c/src/domain/errors/ScraperError.ts#L10)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/domain/errors/ScraperError.ts:8](https://github.com/itsManeka/a
 
 > `optional` **suggestedCooldownMs**: `number`
 
-Defined in: [src/domain/errors/ScraperError.ts:9](https://github.com/itsManeka/amazing-scraper/blob/a0db7f787546ae9abc85e45e904c5a1099521ab0/src/domain/errors/ScraperError.ts#L9)
+Defined in: [src/domain/errors/ScraperError.ts:11](https://github.com/itsManeka/amazing-scraper/blob/128b03445bf0c157b30ea0165ac9152e7754708c/src/domain/errors/ScraperError.ts#L11)
