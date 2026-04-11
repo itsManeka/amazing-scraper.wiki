@@ -8,7 +8,7 @@
 
 > **ExtractCouponProductsResult** = \{ `found`: `false`; `sourceAsin`: `string`; \} \| \{ `found`: `true`; `result`: [`CouponResult`](../interfaces/CouponResult.md); \}
 
-Defined in: [src/domain/entities/CouponResult.ts:21](https://github.com/itsManeka/amazing-scraper/blob/128b03445bf0c157b30ea0165ac9152e7754708c/src/domain/entities/CouponResult.ts#L21)
+Defined in: [src/domain/entities/CouponResult.ts:21](https://github.com/itsManeka/amazing-scraper/blob/823e951cd42ea0db820763476ac6fa1d7aa90cff/src/domain/entities/CouponResult.ts#L21)
 
 Discriminated union returned by the use case.
 - `found: false` — the source ASIN has no active coupon.
