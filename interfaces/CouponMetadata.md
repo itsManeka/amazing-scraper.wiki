@@ -6,7 +6,7 @@
 
 # Interface: CouponMetadata
 
-Defined in: [src/domain/entities/CouponMetadata.ts:6](https://github.com/itsManeka/amazing-scraper/blob/823e951cd42ea0db820763476ac6fa1d7aa90cff/src/domain/entities/CouponMetadata.ts#L6)
+Defined in: [src/domain/entities/CouponMetadata.ts:6](https://github.com/itsManeka/amazing-scraper/blob/d0049264be86bcd877de32911bce68343acb12e8/src/domain/entities/CouponMetadata.ts#L6)
 
 Metadata extracted from an Amazon coupon promotion page.
 All fields are nullable because the Amazon page may not always
@@ -18,7 +18,7 @@ display description or expiration date.
 
 > **description**: `string` \| `null`
 
-Defined in: [src/domain/entities/CouponMetadata.ts:10](https://github.com/itsManeka/amazing-scraper/blob/823e951cd42ea0db820763476ac6fa1d7aa90cff/src/domain/entities/CouponMetadata.ts#L10)
+Defined in: [src/domain/entities/CouponMetadata.ts:10](https://github.com/itsManeka/amazing-scraper/blob/d0049264be86bcd877de32911bce68343acb12e8/src/domain/entities/CouponMetadata.ts#L10)
 
 Additional description or badge (e.g. "Exclusivo para membros Prime").
 
@@ -28,7 +28,7 @@ Additional description or badge (e.g. "Exclusivo para membros Prime").
 
 > **expiresAt**: `string` \| `null`
 
-Defined in: [src/domain/entities/CouponMetadata.ts:12](https://github.com/itsManeka/amazing-scraper/blob/823e951cd42ea0db820763476ac6fa1d7aa90cff/src/domain/entities/CouponMetadata.ts#L12)
+Defined in: [src/domain/entities/CouponMetadata.ts:12](https://github.com/itsManeka/amazing-scraper/blob/d0049264be86bcd877de32911bce68343acb12e8/src/domain/entities/CouponMetadata.ts#L12)
 
 Expiration date as displayed on the page (e.g. "domingo 15 de março de 2026").
 
@@ -38,6 +38,6 @@ Expiration date as displayed on the page (e.g. "domingo 15 de março de 2026").
 
 > **title**: `string` \| `null`
 
-Defined in: [src/domain/entities/CouponMetadata.ts:8](https://github.com/itsManeka/amazing-scraper/blob/823e951cd42ea0db820763476ac6fa1d7aa90cff/src/domain/entities/CouponMetadata.ts#L8)
+Defined in: [src/domain/entities/CouponMetadata.ts:8](https://github.com/itsManeka/amazing-scraper/blob/d0049264be86bcd877de32911bce68343acb12e8/src/domain/entities/CouponMetadata.ts#L8)
 
 Promotion title (e.g. "Só no app: 20% off em itens Brinox").
