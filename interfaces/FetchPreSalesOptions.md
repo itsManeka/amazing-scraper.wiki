@@ -6,7 +6,7 @@
 
 # Interface: FetchPreSalesOptions
 
-Defined in: [src/application/use-cases/FetchPreSales.ts:12](https://github.com/itsManeka/amazing-scraper/blob/4ddb99566ff23315cb46ea8bf4e8768820562fe3/src/application/use-cases/FetchPreSales.ts#L12)
+Defined in: [src/application/use-cases/FetchPreSales.ts:12](https://github.com/itsManeka/amazing-scraper/blob/bba179893ef86df4887b624119b01f4889c97d00/src/application/use-cases/FetchPreSales.ts#L12)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/application/use-cases/FetchPreSales.ts:12](https://github.com/i
 
 > `optional` **limit**: `number`
 
-Defined in: [src/application/use-cases/FetchPreSales.ts:14](https://github.com/itsManeka/amazing-scraper/blob/4ddb99566ff23315cb46ea8bf4e8768820562fe3/src/application/use-cases/FetchPreSales.ts#L14)
+Defined in: [src/application/use-cases/FetchPreSales.ts:14](https://github.com/itsManeka/amazing-scraper/blob/bba179893ef86df4887b624119b01f4889c97d00/src/application/use-cases/FetchPreSales.ts#L14)
 
 Max pages to fetch (default: 5).
 
@@ -24,6 +24,6 @@ Max pages to fetch (default: 5).
 
 > `optional` **stopAtAsin**: `string`
 
-Defined in: [src/application/use-cases/FetchPreSales.ts:16](https://github.com/itsManeka/amazing-scraper/blob/4ddb99566ff23315cb46ea8bf4e8768820562fe3/src/application/use-cases/FetchPreSales.ts#L16)
+Defined in: [src/application/use-cases/FetchPreSales.ts:16](https://github.com/itsManeka/amazing-scraper/blob/bba179893ef86df4887b624119b01f4889c97d00/src/application/use-cases/FetchPreSales.ts#L16)
 
 Stop before collecting this ASIN — it is excluded from the result.
