@@ -6,7 +6,7 @@
 
 # Interface: AmazonCouponScraper
 
-Defined in: [src/index.ts:51](https://github.com/itsManeka/amazing-scraper/blob/b0bf7f6531ad204c1267a9dfb09bdc02e94953f4/src/index.ts#L51)
+Defined in: [src/index.ts:52](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/index.ts#L52)
 
 Public scraper interface returned by `createScraper`.
 
@@ -16,7 +16,7 @@ Public scraper interface returned by `createScraper`.
 
 > **extractCouponProducts**(`couponInfo`): `Promise`\<[`CouponResult`](CouponResult.md)\>
 
-Defined in: [src/index.ts:61](https://github.com/itsManeka/amazing-scraper/blob/b0bf7f6531ad204c1267a9dfb09bdc02e94953f4/src/index.ts#L61)
+Defined in: [src/index.ts:62](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/index.ts#L62)
 
 Extracts all products participating in a coupon promotion.
 Requires `CouponInfo` previously obtained from `fetchProduct`.
@@ -33,11 +33,38 @@ Requires `CouponInfo` previously obtained from `fetchProduct`.
 
 ***
 
+### fetchIndividualCouponTerms()
+
+> **fetchIndividualCouponTerms**(`termsUrl`): `Promise`\<`string` \| `null`\>
+
+Defined in: [src/index.ts:78](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/index.ts#L78)
+
+Fetches the terms text of an "individual" coupon from the Amazon
+popover endpoint (`/promotion/details/popup/{PROMOTION_ID}`).
+
+Accepts the relative or absolute URL exposed by
+`IndividualCouponInfo.termsUrl`. The resolved hostname is pinned to
+`www.amazon.com.br` to mitigate SSRF. Returns `null` on network
+failure, non-200 response, foreign-host URL, or when the terms
+selector is absent.
+
+#### Parameters
+
+##### termsUrl
+
+`string`
+
+#### Returns
+
+`Promise`\<`string` \| `null`\>
+
+***
+
 ### fetchPreSales()
 
 > **fetchPreSales**(`options?`): `Promise`\<[`FetchPreSalesResult`](FetchPreSalesResult.md)\>
 
-Defined in: [src/index.ts:66](https://github.com/itsManeka/amazing-scraper/blob/b0bf7f6531ad204c1267a9dfb09bdc02e94953f4/src/index.ts#L66)
+Defined in: [src/index.ts:67](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/index.ts#L67)
 
 Fetches pre-sale ASINs from the Amazon HQ & Manga search page.
 Paginates and stops based on page limit or stop-ASIN sentinel.
@@ -58,7 +85,7 @@ Paginates and stops based on page limit or stop-ASIN sentinel.
 
 > **fetchProduct**(`asin`): `Promise`\<[`ProductPage`](ProductPage.md)\>
 
-Defined in: [src/index.ts:56](https://github.com/itsManeka/amazing-scraper/blob/b0bf7f6531ad204c1267a9dfb09bdc02e94953f4/src/index.ts#L56)
+Defined in: [src/index.ts:57](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/index.ts#L57)
 
 Fetches a single product page and returns its structured data.
 Does not follow coupon links or paginate.

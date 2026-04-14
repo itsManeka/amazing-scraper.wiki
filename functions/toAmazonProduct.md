@@ -8,7 +8,7 @@
 
 > **toAmazonProduct**(`page`): [`ScrapedAmazonProduct`](../interfaces/ScrapedAmazonProduct.md)
 
-Defined in: [src/domain/mappers/toAmazonProduct.ts:35](https://github.com/itsManeka/amazing-scraper/blob/b0bf7f6531ad204c1267a9dfb09bdc02e94953f4/src/domain/mappers/toAmazonProduct.ts#L35)
+Defined in: [src/domain/mappers/toAmazonProduct.ts:35](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/domain/mappers/toAmazonProduct.ts#L35)
 
 Mapeia um `ProductPage` do amazing-scraper para o formato `ScrapedAmazonProduct`,
 compatível com a interface `AmazonProduct` da PA-API.
