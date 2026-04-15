@@ -6,7 +6,7 @@
 
 # Interface: ProductPage
 
-Defined in: [src/domain/entities/ProductPage.ts:7](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L7)
+Defined in: [src/domain/entities/ProductPage.ts:7](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L7)
 
 Represents the data extracted from a single Amazon product detail page.
 
@@ -16,7 +16,7 @@ Represents the data extracted from a single Amazon product detail page.
 
 > **asin**: `string`
 
-Defined in: [src/domain/entities/ProductPage.ts:9](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L9)
+Defined in: [src/domain/entities/ProductPage.ts:9](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L9)
 
 The product's ASIN identifier.
 
@@ -26,7 +26,7 @@ The product's ASIN identifier.
 
 > `optional` **contributors**: `string`[]
 
-Defined in: [src/domain/entities/ProductPage.ts:59](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L59)
+Defined in: [src/domain/entities/ProductPage.ts:59](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L59)
 
 List of contributors with roles (e.g. ["Author Name (Autor)", "Translator (Tradutor)"]).
 
@@ -36,7 +36,7 @@ List of contributors with roles (e.g. ["Author Name (Autor)", "Translator (Tradu
 
 > **couponInfo**: [`CouponInfo`](CouponInfo.md) \| `null`
 
-Defined in: [src/domain/entities/ProductPage.ts:33](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L33)
+Defined in: [src/domain/entities/ProductPage.ts:33](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L33)
 
 Coupon promotion details, or `null` when no coupon is present.
 
@@ -46,7 +46,7 @@ Coupon promotion details, or `null` when no coupon is present.
 
 > `optional` **format**: `string`
 
-Defined in: [src/domain/entities/ProductPage.ts:55](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L55)
+Defined in: [src/domain/entities/ProductPage.ts:55](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L55)
 
 Product format/binding (e.g. "Capa dura", "Capa Comum", "Kindle").
 
@@ -56,7 +56,7 @@ Product format/binding (e.g. "Capa dura", "Capa Comum", "Kindle").
 
 > **hasCoupon**: `boolean`
 
-Defined in: [src/domain/entities/ProductPage.ts:31](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L31)
+Defined in: [src/domain/entities/ProductPage.ts:31](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L31)
 
 Whether a coupon promotion was found on this page.
 
@@ -66,7 +66,7 @@ Whether a coupon promotion was found on this page.
 
 > `optional` **imageUrl**: `string`
 
-Defined in: [src/domain/entities/ProductPage.ts:51](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L51)
+Defined in: [src/domain/entities/ProductPage.ts:51](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L51)
 
 High-resolution product image URL from the landing image.
 
@@ -76,7 +76,7 @@ High-resolution product image URL from the landing image.
 
 > `optional` **individualCouponInfo**: [`IndividualCouponInfo`](IndividualCouponInfo.md) \| `null`
 
-Defined in: [src/domain/entities/ProductPage.ts:43](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L43)
+Defined in: [src/domain/entities/ProductPage.ts:43](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L43)
 
 Inline "individual" coupon details discovered on the product page when no
 PSP-style coupon was found. Populated only when `couponInfo` is `null` and
@@ -92,7 +92,7 @@ price calculation — they are persisted as standalone coupons (see F17).
 
 > **inStock**: `boolean`
 
-Defined in: [src/domain/entities/ProductPage.ts:49](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L49)
+Defined in: [src/domain/entities/ProductPage.ts:49](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L49)
 
 Whether the product is currently in stock.
 
@@ -102,7 +102,7 @@ Whether the product is currently in stock.
 
 > **isPreOrder**: `boolean`
 
-Defined in: [src/domain/entities/ProductPage.ts:53](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L53)
+Defined in: [src/domain/entities/ProductPage.ts:53](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L53)
 
 Whether the product is available for pre-order only.
 
@@ -112,7 +112,7 @@ Whether the product is available for pre-order only.
 
 > `optional` **offerId**: `string`
 
-Defined in: [src/domain/entities/ProductPage.ts:47](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L47)
+Defined in: [src/domain/entities/ProductPage.ts:47](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L47)
 
 Merchant ID from the buy-box seller (e.g. "A1ZZFT5FULY4LN" for Amazon BR).
 
@@ -122,7 +122,7 @@ Merchant ID from the buy-box seller (e.g. "A1ZZFT5FULY4LN" for Amazon BR).
 
 > **originalPrice**: `string` \| `null`
 
-Defined in: [src/domain/entities/ProductPage.ts:23](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L23)
+Defined in: [src/domain/entities/ProductPage.ts:23](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L23)
 
 Original/list price before discounts (e.g. "R$ 149,90"), or `null` when the selector
 did not find a value on the page.
@@ -133,7 +133,7 @@ did not find a value on the page.
 
 > **price**: `string` \| `null`
 
-Defined in: [src/domain/entities/ProductPage.ts:18](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L18)
+Defined in: [src/domain/entities/ProductPage.ts:18](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L18)
 
 Current selling price as a formatted string (e.g. "R$ 99,90"), or `null` when the
 price selector did not find any value on the page.
@@ -146,7 +146,7 @@ free. A string value of `'R$ 0,00'` represents a legitimately free product (e.g.
 
 > **prime**: `boolean`
 
-Defined in: [src/domain/entities/ProductPage.ts:25](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L25)
+Defined in: [src/domain/entities/ProductPage.ts:25](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L25)
 
 Whether the product is eligible for Amazon Prime shipping.
 
@@ -156,7 +156,7 @@ Whether the product is eligible for Amazon Prime shipping.
 
 > `optional` **productGroup**: `string`
 
-Defined in: [src/domain/entities/ProductPage.ts:61](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L61)
+Defined in: [src/domain/entities/ProductPage.ts:61](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L61)
 
 Product group label following PA API DisplayValue convention (e.g. "Book", "DVD", "Video Games").
 
@@ -166,7 +166,7 @@ Product group label following PA API DisplayValue convention (e.g. "Book", "DVD"
 
 > `optional` **publisher**: `string`
 
-Defined in: [src/domain/entities/ProductPage.ts:57](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L57)
+Defined in: [src/domain/entities/ProductPage.ts:57](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L57)
 
 Publisher name (e.g. "Intrínseca", "Panini").
 
@@ -176,7 +176,7 @@ Publisher name (e.g. "Intrínseca", "Panini").
 
 > **rating**: `number`
 
-Defined in: [src/domain/entities/ProductPage.ts:27](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L27)
+Defined in: [src/domain/entities/ProductPage.ts:27](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L27)
 
 Average customer rating (0–5).
 
@@ -186,7 +186,7 @@ Average customer rating (0–5).
 
 > **reviewCount**: `number`
 
-Defined in: [src/domain/entities/ProductPage.ts:29](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L29)
+Defined in: [src/domain/entities/ProductPage.ts:29](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L29)
 
 Total number of customer reviews.
 
@@ -196,7 +196,7 @@ Total number of customer reviews.
 
 > **title**: `string`
 
-Defined in: [src/domain/entities/ProductPage.ts:11](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L11)
+Defined in: [src/domain/entities/ProductPage.ts:11](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L11)
 
 Product title extracted from the page.
 
@@ -206,6 +206,6 @@ Product title extracted from the page.
 
 > **url**: `string`
 
-Defined in: [src/domain/entities/ProductPage.ts:45](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/entities/ProductPage.ts#L45)
+Defined in: [src/domain/entities/ProductPage.ts:45](https://github.com/itsManeka/amazing-scraper/blob/e85fdc740a0aab8b1c7077eeb2a7767b3c21d6e0/src/domain/entities/ProductPage.ts#L45)
 
 Canonical URL used to fetch this page.
