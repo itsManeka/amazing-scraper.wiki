@@ -8,7 +8,7 @@
 
 > **createScraper**(`options?`): [`AmazonCouponScraper`](../interfaces/AmazonCouponScraper.md)
 
-Defined in: [src/index.ts:102](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/index.ts#L102)
+Defined in: [src/index.ts:102](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/index.ts#L102)
 
 Factory function to create an Amazon coupon scraper instance.
 

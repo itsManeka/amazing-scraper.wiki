@@ -8,7 +8,7 @@
 
 > **parseAmazonPrice**(`formatted`): `number`
 
-Defined in: [src/domain/mappers/toAmazonProduct.ts:13](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/domain/mappers/toAmazonProduct.ts#L13)
+Defined in: [src/domain/mappers/toAmazonProduct.ts:13](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/mappers/toAmazonProduct.ts#L13)
 
 Converte uma string de preço em Real para número.
 

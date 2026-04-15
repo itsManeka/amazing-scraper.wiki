@@ -8,4 +8,4 @@
 
 > **ScraperErrorCode** = `"csrf_not_found"` \| `"blocked"` \| `"session_expired"` \| `"no_coupon"` \| `"price_not_found"` \| `"incomplete_data"`
 
-Defined in: [src/domain/errors/ScraperError.ts:1](https://github.com/itsManeka/amazing-scraper/blob/80d90c6a6999721bb08e39f27ee632900fc94128/src/domain/errors/ScraperError.ts#L1)
+Defined in: [src/domain/errors/ScraperError.ts:1](https://github.com/itsManeka/amazing-scraper/blob/a1d565052fedf8891847417c3f3cd47bf6969cf5/src/domain/errors/ScraperError.ts#L1)
