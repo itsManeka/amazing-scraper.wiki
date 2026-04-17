@@ -6,7 +6,7 @@
 
 # Interface: HttpClient
 
-Defined in: [src/application/ports/HttpClient.ts:23](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/application/ports/HttpClient.ts#L23)
+Defined in: [src/application/ports/HttpClient.ts:23](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/application/ports/HttpClient.ts#L23)
 
 Port for HTTP operations.
 Implementations must preserve cookies across requests within the same session.
@@ -17,7 +17,7 @@ Implementations must preserve cookies across requests within the same session.
 
 > **get**(`url`, `headers?`, `options?`): `Promise`\<[`HttpResponse`](HttpResponse.md)\>
 
-Defined in: [src/application/ports/HttpClient.ts:30](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/application/ports/HttpClient.ts#L30)
+Defined in: [src/application/ports/HttpClient.ts:30](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/application/ports/HttpClient.ts#L30)
 
 Performs a GET request.
 
@@ -51,7 +51,7 @@ Optional per-request guards (see [HttpGetOptions](HttpGetOptions.md))
 
 > **post**(`url`, `data`, `options`, `headers?`): `Promise`\<[`HttpResponse`](HttpResponse.md)\>
 
-Defined in: [src/application/ports/HttpClient.ts:43](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/application/ports/HttpClient.ts#L43)
+Defined in: [src/application/ports/HttpClient.ts:43](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/application/ports/HttpClient.ts#L43)
 
 Performs a POST request.
 

@@ -6,7 +6,7 @@
 
 # Interface: ScraperOptions
 
-Defined in: [src/index.ts:32](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/index.ts#L32)
+Defined in: [src/index.ts:32](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/index.ts#L32)
 
 Configuration options for the scraper factory.
 
@@ -16,7 +16,7 @@ Configuration options for the scraper factory.
 
 > `optional` **delayMs**: [`DelayConfig`](DelayConfig.md)
 
-Defined in: [src/index.ts:34](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/index.ts#L34)
+Defined in: [src/index.ts:34](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/index.ts#L34)
 
 Random delay range between requests (default: { min: 1000, max: 2000 })
 
@@ -26,7 +26,7 @@ Random delay range between requests (default: { min: 1000, max: 2000 })
 
 > `optional` **httpClient**: [`HttpClient`](HttpClient.md)
 
-Defined in: [src/index.ts:46](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/index.ts#L46)
+Defined in: [src/index.ts:46](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/index.ts#L46)
 
 Custom HTTP client (default: AxiosHttpClient with cookie jar)
 
@@ -36,7 +36,7 @@ Custom HTTP client (default: AxiosHttpClient with cookie jar)
 
 > `optional` **logger**: [`Logger`](Logger.md)
 
-Defined in: [src/index.ts:36](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/index.ts#L36)
+Defined in: [src/index.ts:36](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/index.ts#L36)
 
 Custom logger implementation (default: ConsoleLogger with JSON output)
 
@@ -46,7 +46,7 @@ Custom logger implementation (default: ConsoleLogger with JSON output)
 
 > `optional` **onBlocked**: (`error`) => `Promise`\<`void`\>
 
-Defined in: [src/index.ts:44](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/index.ts#L44)
+Defined in: [src/index.ts:44](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/index.ts#L44)
 
 Callback invoked before throwing on block/CAPTCHA/session errors.
 
@@ -66,7 +66,7 @@ Callback invoked before throwing on block/CAPTCHA/session errors.
 
 > `optional` **paginationLimits**: [`PaginationLimits`](PaginationLimits.md)
 
-Defined in: [src/index.ts:38](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/index.ts#L38)
+Defined in: [src/index.ts:38](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/index.ts#L38)
 
 Pagination safety limits to prevent runaway extraction
 
@@ -76,7 +76,7 @@ Pagination safety limits to prevent runaway extraction
 
 > `optional` **retryPolicy**: [`RetryPolicy`](RetryPolicy.md)
 
-Defined in: [src/index.ts:42](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/index.ts#L42)
+Defined in: [src/index.ts:42](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/index.ts#L42)
 
 Custom retry policy (default: ExponentialBackoffRetry with 3 retries)
 
@@ -86,6 +86,6 @@ Custom retry policy (default: ExponentialBackoffRetry with 3 retries)
 
 > `optional` **userAgentProvider**: [`UserAgentProvider`](UserAgentProvider.md)
 
-Defined in: [src/index.ts:40](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/index.ts#L40)
+Defined in: [src/index.ts:40](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/index.ts#L40)
 
 Custom User-Agent provider (default: RotatingUserAgentProvider)

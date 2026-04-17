@@ -6,7 +6,7 @@
 
 # Interface: IndividualCouponInfo
 
-Defined in: [src/domain/entities/IndividualCouponInfo.ts:16](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/domain/entities/IndividualCouponInfo.ts#L16)
+Defined in: [src/domain/entities/IndividualCouponInfo.ts:16](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/IndividualCouponInfo.ts#L16)
 
 Information extracted from an inline "individual" coupon shown on the product
 page (not a coupon with a dedicated `/promotion/psp/` page and participating
@@ -28,7 +28,7 @@ where they were discovered — and must not be used for price calculation.
 
 > **couponCode**: `string` \| `null`
 
-Defined in: [src/domain/entities/IndividualCouponInfo.ts:27](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/domain/entities/IndividualCouponInfo.ts#L27)
+Defined in: [src/domain/entities/IndividualCouponInfo.ts:27](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/IndividualCouponInfo.ts#L27)
 
 Alphanumeric coupon code shown in the inline message
 (e.g. "VEMNOAPP" from "Insira o código VEMNOAPP na hora do pagamento").
@@ -40,7 +40,7 @@ Alphanumeric coupon code shown in the inline message
 
 > **description**: `string` \| `null`
 
-Defined in: [src/domain/entities/IndividualCouponInfo.ts:37](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/domain/entities/IndividualCouponInfo.ts#L37)
+Defined in: [src/domain/entities/IndividualCouponInfo.ts:37](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/IndividualCouponInfo.ts#L37)
 
 Human-readable message shown in the inline block (normalised text),
 without the leading "off." prefix. `null` when the message container is empty.
@@ -51,7 +51,7 @@ without the leading "off." prefix. `null` when the message container is empty.
 
 > **discountText**: `string` \| `null`
 
-Defined in: [src/domain/entities/IndividualCouponInfo.ts:32](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/domain/entities/IndividualCouponInfo.ts#L32)
+Defined in: [src/domain/entities/IndividualCouponInfo.ts:32](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/IndividualCouponInfo.ts#L32)
 
 Discount text extracted from the badge element adjacent to promoMessageCXCW
 (e.g. "R$20", "20%"). `null` when the badge element is not found.
@@ -62,7 +62,7 @@ Discount text extracted from the badge element adjacent to promoMessageCXCW
 
 > **isIndividual**: `true`
 
-Defined in: [src/domain/entities/IndividualCouponInfo.ts:46](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/domain/entities/IndividualCouponInfo.ts#L46)
+Defined in: [src/domain/entities/IndividualCouponInfo.ts:46](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/IndividualCouponInfo.ts#L46)
 
 Discriminant to distinguish from `CouponInfo`. Always `true`.
 
@@ -72,7 +72,7 @@ Discriminant to distinguish from `CouponInfo`. Always `true`.
 
 > **promotionId**: `string`
 
-Defined in: [src/domain/entities/IndividualCouponInfo.ts:21](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/domain/entities/IndividualCouponInfo.ts#L21)
+Defined in: [src/domain/entities/IndividualCouponInfo.ts:21](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/IndividualCouponInfo.ts#L21)
 
 Promotion id extracted from `amzn1.promotion.{ID}` in the
 `data-csa-c-item-id` attribute (e.g. "ATVO4IBO0PTIE").
@@ -83,7 +83,7 @@ Promotion id extracted from `amzn1.promotion.{ID}` in the
 
 > **termsUrl**: `string` \| `null`
 
-Defined in: [src/domain/entities/IndividualCouponInfo.ts:44](https://github.com/itsManeka/amazing-scraper/blob/fc9b98346be2c4d2da25d5dc7ac22cd59d965bbe/src/domain/entities/IndividualCouponInfo.ts#L44)
+Defined in: [src/domain/entities/IndividualCouponInfo.ts:44](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/IndividualCouponInfo.ts#L44)
 
 Relative URL of the popover endpoint that serves the coupon terms
 (e.g. "/promotion/details/popup/ATVO4IBO0PTIE?ref=cxcw_bxgx_tc_...").
