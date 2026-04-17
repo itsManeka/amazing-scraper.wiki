@@ -6,7 +6,7 @@
 
 # Interface: HttpGetOptions
 
-Defined in: [src/application/ports/HttpClient.ts:15](https://github.com/itsManeka/amazing-scraper/blob/22543daf851c89ec8b4ce3e4b7db67c28f0f7fe6/src/application/ports/HttpClient.ts#L15)
+Defined in: [src/application/ports/HttpClient.ts:15](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/application/ports/HttpClient.ts#L15)
 
 Optional per-request guards supported by [HttpClient.get](HttpClient.md#get).
 
@@ -22,4 +22,4 @@ Optional per-request guards supported by [HttpClient.get](HttpClient.md#get).
 
 > `optional` **allowedRedirectHosts**: `string`[]
 
-Defined in: [src/application/ports/HttpClient.ts:16](https://github.com/itsManeka/amazing-scraper/blob/22543daf851c89ec8b4ce3e4b7db67c28f0f7fe6/src/application/ports/HttpClient.ts#L16)
+Defined in: [src/application/ports/HttpClient.ts:16](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/application/ports/HttpClient.ts#L16)
