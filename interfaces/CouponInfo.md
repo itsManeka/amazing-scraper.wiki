@@ -6,7 +6,7 @@
 
 # Interface: CouponInfo
 
-Defined in: [src/domain/entities/CouponInfo.ts:6](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/CouponInfo.ts#L6)
+Defined in: [src/domain/entities/CouponInfo.ts:6](https://github.com/itsManeka/amazing-scraper/blob/65eefdf41476c60853e90a033c204579c3cee7a4/src/domain/entities/CouponInfo.ts#L6)
 
 Information extracted from a product page's coupon link.
 `promotionMerchantId` is kept as a separate field from `redirectMerchantId`
@@ -18,7 +18,7 @@ because the POST payload uses both, and they may diverge across different coupon
 
 > **couponCode**: `string` \| `null`
 
-Defined in: [src/domain/entities/CouponInfo.ts:16](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/CouponInfo.ts#L16)
+Defined in: [src/domain/entities/CouponInfo.ts:16](https://github.com/itsManeka/amazing-scraper/blob/65eefdf41476c60853e90a033c204579c3cee7a4/src/domain/entities/CouponInfo.ts#L16)
 
 Alphanumeric coupon code extracted from the product page text
 (e.g. "FJOVKLWWIZXM" from "com o cupom FJOVKLWWIZXM").
@@ -30,7 +30,7 @@ Alphanumeric coupon code extracted from the product page text
 
 > **promotionId**: `string`
 
-Defined in: [src/domain/entities/CouponInfo.ts:7](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/CouponInfo.ts#L7)
+Defined in: [src/domain/entities/CouponInfo.ts:7](https://github.com/itsManeka/amazing-scraper/blob/65eefdf41476c60853e90a033c204579c3cee7a4/src/domain/entities/CouponInfo.ts#L7)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/domain/entities/CouponInfo.ts:7](https://github.com/itsManeka/a
 
 > **promotionMerchantId**: `string`
 
-Defined in: [src/domain/entities/CouponInfo.ts:10](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/CouponInfo.ts#L10)
+Defined in: [src/domain/entities/CouponInfo.ts:10](https://github.com/itsManeka/amazing-scraper/blob/65eefdf41476c60853e90a033c204579c3cee7a4/src/domain/entities/CouponInfo.ts#L10)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/domain/entities/CouponInfo.ts:10](https://github.com/itsManeka/
 
 > **redirectAsin**: `string`
 
-Defined in: [src/domain/entities/CouponInfo.ts:8](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/CouponInfo.ts#L8)
+Defined in: [src/domain/entities/CouponInfo.ts:8](https://github.com/itsManeka/amazing-scraper/blob/65eefdf41476c60853e90a033c204579c3cee7a4/src/domain/entities/CouponInfo.ts#L8)
 
 ***
 
@@ -54,4 +54,4 @@ Defined in: [src/domain/entities/CouponInfo.ts:8](https://github.com/itsManeka/a
 
 > **redirectMerchantId**: `string`
 
-Defined in: [src/domain/entities/CouponInfo.ts:9](https://github.com/itsManeka/amazing-scraper/blob/c7c50f86ce8961f3a50957fcbf4b899416ce6a3b/src/domain/entities/CouponInfo.ts#L9)
+Defined in: [src/domain/entities/CouponInfo.ts:9](https://github.com/itsManeka/amazing-scraper/blob/65eefdf41476c60853e90a033c204579c3cee7a4/src/domain/entities/CouponInfo.ts#L9)
