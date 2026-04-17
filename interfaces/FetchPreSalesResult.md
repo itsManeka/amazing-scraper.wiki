@@ -6,7 +6,7 @@
 
 # Interface: FetchPreSalesResult
 
-Defined in: [src/domain/entities/FetchPreSalesResult.ts:4](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/FetchPreSalesResult.ts#L4)
+Defined in: [src/domain/entities/FetchPreSalesResult.ts:4](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/FetchPreSalesResult.ts#L4)
 
 Result of fetching pre-sale ASINs from the Amazon search page.
 
@@ -16,4 +16,4 @@ Result of fetching pre-sale ASINs from the Amazon search page.
 
 > **asins**: `string`[]
 
-Defined in: [src/domain/entities/FetchPreSalesResult.ts:5](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/FetchPreSalesResult.ts#L5)
+Defined in: [src/domain/entities/FetchPreSalesResult.ts:5](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/FetchPreSalesResult.ts#L5)

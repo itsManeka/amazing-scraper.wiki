@@ -6,7 +6,7 @@
 
 # Interface: ScrapedAmazonProduct
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:10](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L10)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:10](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L10)
 
 Dados do produto extraídos por scraping, com a mesma forma retornada
 pela Amazon PA-API. Permite usar o amazing-scraper como fallback da PA-API.
@@ -22,7 +22,7 @@ Mapeamento dos campos de `ProductPage`:
 
 > `optional` **contributors**: `string`[]
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:32](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L32)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:32](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L32)
 
 Lista de colaboradores com papéis (ex: ["Nome Autor (Autor)"]).
 
@@ -32,7 +32,7 @@ Lista de colaboradores com papéis (ex: ["Nome Autor (Autor)"]).
 
 > **currentPrice**: `number`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:18](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L18)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:18](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L18)
 
 Preço atual de venda.
 
@@ -42,7 +42,7 @@ Preço atual de venda.
 
 > `optional` **format**: `string`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:28](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L28)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:28](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L28)
 
 Formato/encadernação (ex: "Capa dura", "Capa Comum", "Kindle").
 
@@ -52,7 +52,7 @@ Formato/encadernação (ex: "Capa dura", "Capa Comum", "Kindle").
 
 > **fullPrice**: `number`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:16](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L16)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:16](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L16)
 
 Preço cheio (antes de desconto). Igual a `currentPrice` quando sem desconto.
 
@@ -62,7 +62,7 @@ Preço cheio (antes de desconto). Igual a `currentPrice` quando sem desconto.
 
 > **imageUrl**: `string`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:22](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L22)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:22](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L22)
 
 URL da imagem principal (string vazia quando indisponível).
 
@@ -72,7 +72,7 @@ URL da imagem principal (string vazia quando indisponível).
 
 > **inStock**: `boolean`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:20](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L20)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:20](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L20)
 
 Se o produto está disponível para compra imediata.
 
@@ -82,7 +82,7 @@ Se o produto está disponível para compra imediata.
 
 > **isPreOrder**: `boolean`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:24](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L24)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:24](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L24)
 
 Se o produto está disponível apenas como pré-venda.
 
@@ -92,7 +92,7 @@ Se o produto está disponível apenas como pré-venda.
 
 > `optional` **offerId**: `string`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:12](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L12)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:12](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L12)
 
 Merchant ID do vendedor da buy-box (ausente quando fora de estoque).
 
@@ -102,7 +102,7 @@ Merchant ID do vendedor da buy-box (ausente quando fora de estoque).
 
 > `optional` **productGroup**: `string`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:34](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L34)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:34](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L34)
 
 Grupo do produto seguindo convenção PA-API (ex: "Book", "DVD").
 
@@ -112,7 +112,7 @@ Grupo do produto seguindo convenção PA-API (ex: "Book", "DVD").
 
 > `optional` **publisher**: `string`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:30](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L30)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:30](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L30)
 
 Editora (ex: "Intrínseca", "Panini").
 
@@ -122,7 +122,7 @@ Editora (ex: "Intrínseca", "Panini").
 
 > **title**: `string`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:14](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L14)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:14](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L14)
 
 Título do produto.
 
@@ -132,6 +132,6 @@ Título do produto.
 
 > **url**: `string`
 
-Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:26](https://github.com/itsManeka/amazing-scraper/blob/0ea933a5487123cce1b22cde8d4cad031a0a09a5/src/domain/entities/ScrapedAmazonProduct.ts#L26)
+Defined in: [src/domain/entities/ScrapedAmazonProduct.ts:26](https://github.com/itsManeka/amazing-scraper/blob/f745273972a859da8160fcfd4cbef2e7813cd718/src/domain/entities/ScrapedAmazonProduct.ts#L26)
 
 URL da página do produto na Amazon.
