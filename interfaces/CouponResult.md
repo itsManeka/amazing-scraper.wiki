@@ -6,7 +6,7 @@
 
 # Interface: CouponResult
 
-Defined in: [src/domain/entities/CouponResult.ts:7](https://github.com/itsManeka/amazing-scraper/blob/f0066f075636f1e1b40740995782681c539875fe/src/domain/entities/CouponResult.ts#L7)
+Defined in: [src/domain/entities/CouponResult.ts:7](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/domain/entities/CouponResult.ts#L7)
 
 Final structured result of a coupon product extraction.
 
@@ -16,7 +16,7 @@ Final structured result of a coupon product extraction.
 
 > `optional` **metadata**: [`CouponMetadata`](CouponMetadata.md)
 
-Defined in: [src/domain/entities/CouponResult.ts:12](https://github.com/itsManeka/amazing-scraper/blob/f0066f075636f1e1b40740995782681c539875fe/src/domain/entities/CouponResult.ts#L12)
+Defined in: [src/domain/entities/CouponResult.ts:12](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/domain/entities/CouponResult.ts#L12)
 
 Coupon promotion metadata (title, description, expiration).
 
@@ -26,7 +26,7 @@ Coupon promotion metadata (title, description, expiration).
 
 > **products**: [`Product`](Product.md)[]
 
-Defined in: [src/domain/entities/CouponResult.ts:10](https://github.com/itsManeka/amazing-scraper/blob/f0066f075636f1e1b40740995782681c539875fe/src/domain/entities/CouponResult.ts#L10)
+Defined in: [src/domain/entities/CouponResult.ts:10](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/domain/entities/CouponResult.ts#L10)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/domain/entities/CouponResult.ts:10](https://github.com/itsManek
 
 > **promotionId**: `string`
 
-Defined in: [src/domain/entities/CouponResult.ts:8](https://github.com/itsManeka/amazing-scraper/blob/f0066f075636f1e1b40740995782681c539875fe/src/domain/entities/CouponResult.ts#L8)
+Defined in: [src/domain/entities/CouponResult.ts:8](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/domain/entities/CouponResult.ts#L8)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [src/domain/entities/CouponResult.ts:8](https://github.com/itsManeka
 
 > **totalProducts**: `number`
 
-Defined in: [src/domain/entities/CouponResult.ts:9](https://github.com/itsManeka/amazing-scraper/blob/f0066f075636f1e1b40740995782681c539875fe/src/domain/entities/CouponResult.ts#L9)
+Defined in: [src/domain/entities/CouponResult.ts:9](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/domain/entities/CouponResult.ts#L9)

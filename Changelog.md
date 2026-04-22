@@ -1,3 +1,10 @@
+# [1.14.0](https://github.com/itsmaneka/amazing-scraper/compare/v1.13.1...v1.14.0) (2026-04-22)
+
+
+### Features
+
+* **scraper:** extract applicable coupon products and expiration ([24bec98](https://github.com/itsmaneka/amazing-scraper/commit/24bec98dd403d9d03017bf881a8f09d003fa4c1c))
+
 ## [1.13.1](https://github.com/itsmaneka/amazing-scraper/compare/v1.13.0...v1.13.1) (2026-04-20)
 
 
@@ -16,6 +23,8 @@
 
 ### Added
 - Detect "applicable" coupons (generic "Aplicar cupom de X%" label without code) in product pages; expose via new optional fields on `IndividualCouponInfo`: `isApplicable`, `participatingProductsUrl`, `discountPercent`.
+- New method `scraper.extractApplicableCouponProducts(couponInfo, sourceAsin)` to retrieve participating ASINs and expiration date for applicable coupons. Coupon-03 (no product list) returns only `sourceAsin`; coupon-04 (with product list) paginates the coupon page and returns all participating ASINs. Exported type: `ApplicableCouponResult`.
+- New `ScraperError` code `not_applicable_coupon` thrown when `extractApplicableCouponProducts` is called with a coupon that has `isApplicable !== true`.
 
 ### Fixed
 - Applicable coupons whose participating-products link points to `/promotion/psp/<id>` were misclassified as PSP coupons; detection now gives precedence to the "Aplicar cupom de X%" container over the PSP href pattern.

@@ -11,6 +11,7 @@
 ## Interfaces
 
 - [AmazonCouponScraper](interfaces/AmazonCouponScraper.md)
+- [ApplicableCouponResult](interfaces/ApplicableCouponResult.md)
 - [CouponInfo](interfaces/CouponInfo.md)
 - [CouponMetadata](interfaces/CouponMetadata.md)
 - [CouponResult](interfaces/CouponResult.md)
