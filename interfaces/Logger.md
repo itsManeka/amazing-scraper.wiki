@@ -6,7 +6,7 @@
 
 # Interface: Logger
 
-Defined in: [src/application/ports/Logger.ts:4](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/application/ports/Logger.ts#L4)
+Defined in: [src/application/ports/Logger.ts:4](https://github.com/itsManeka/amazing-scraper/blob/99d6c7af3f37a778cb9bd103f27484a572f7410f/src/application/ports/Logger.ts#L4)
 
 Port for structured logging.
 
@@ -16,7 +16,7 @@ Port for structured logging.
 
 > **error**(`message`, `context?`): `void`
 
-Defined in: [src/application/ports/Logger.ts:7](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/application/ports/Logger.ts#L7)
+Defined in: [src/application/ports/Logger.ts:7](https://github.com/itsManeka/amazing-scraper/blob/99d6c7af3f37a778cb9bd103f27484a572f7410f/src/application/ports/Logger.ts#L7)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/application/ports/Logger.ts:7](https://github.com/itsManeka/ama
 
 > **info**(`message`, `context?`): `void`
 
-Defined in: [src/application/ports/Logger.ts:5](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/application/ports/Logger.ts#L5)
+Defined in: [src/application/ports/Logger.ts:5](https://github.com/itsManeka/amazing-scraper/blob/99d6c7af3f37a778cb9bd103f27484a572f7410f/src/application/ports/Logger.ts#L5)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/application/ports/Logger.ts:5](https://github.com/itsManeka/ama
 
 > **warn**(`message`, `context?`): `void`
 
-Defined in: [src/application/ports/Logger.ts:6](https://github.com/itsManeka/amazing-scraper/blob/347cfd9dcbef8f5ad7620b20e2231474848816e6/src/application/ports/Logger.ts#L6)
+Defined in: [src/application/ports/Logger.ts:6](https://github.com/itsManeka/amazing-scraper/blob/99d6c7af3f37a778cb9bd103f27484a572f7410f/src/application/ports/Logger.ts#L6)
 
 #### Parameters
 
