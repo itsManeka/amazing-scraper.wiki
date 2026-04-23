@@ -6,7 +6,7 @@
 
 # Interface: RetryDecision
 
-Defined in: [src/application/ports/RetryPolicy.ts:10](https://github.com/itsManeka/amazing-scraper/blob/d5212df5e5398df224d373c4543a55f7387547ff/src/application/ports/RetryPolicy.ts#L10)
+Defined in: [src/application/ports/RetryPolicy.ts:10](https://github.com/itsManeka/amazing-scraper/blob/84affb9b967977c022bbaf756bdb40ddb815d27e/src/application/ports/RetryPolicy.ts#L10)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/application/ports/RetryPolicy.ts:10](https://github.com/itsMane
 
 > **delayMs**: `number`
 
-Defined in: [src/application/ports/RetryPolicy.ts:12](https://github.com/itsManeka/amazing-scraper/blob/d5212df5e5398df224d373c4543a55f7387547ff/src/application/ports/RetryPolicy.ts#L12)
+Defined in: [src/application/ports/RetryPolicy.ts:12](https://github.com/itsManeka/amazing-scraper/blob/84affb9b967977c022bbaf756bdb40ddb815d27e/src/application/ports/RetryPolicy.ts#L12)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/application/ports/RetryPolicy.ts:12](https://github.com/itsMane
 
 > **shouldRetry**: `boolean`
 
-Defined in: [src/application/ports/RetryPolicy.ts:11](https://github.com/itsManeka/amazing-scraper/blob/d5212df5e5398df224d373c4543a55f7387547ff/src/application/ports/RetryPolicy.ts#L11)
+Defined in: [src/application/ports/RetryPolicy.ts:11](https://github.com/itsManeka/amazing-scraper/blob/84affb9b967977c022bbaf756bdb40ddb815d27e/src/application/ports/RetryPolicy.ts#L11)

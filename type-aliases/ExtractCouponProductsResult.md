@@ -8,7 +8,7 @@
 
 > **ExtractCouponProductsResult** = \{ `found`: `false`; \} \| \{ `found`: `true`; `result`: [`CouponResult`](../interfaces/CouponResult.md); \}
 
-Defined in: [src/domain/entities/CouponResult.ts:20](https://github.com/itsManeka/amazing-scraper/blob/d5212df5e5398df224d373c4543a55f7387547ff/src/domain/entities/CouponResult.ts#L20)
+Defined in: [src/domain/entities/CouponResult.ts:20](https://github.com/itsManeka/amazing-scraper/blob/84affb9b967977c022bbaf756bdb40ddb815d27e/src/domain/entities/CouponResult.ts#L20)
 
 Discriminated union returned by the use case.
 - `found: false` — the promotion has no active coupon.
