@@ -6,7 +6,7 @@
 
 # Interface: ApplicableCouponResult
 
-Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:24](https://github.com/itsManeka/amazing-scraper/blob/84affb9b967977c022bbaf756bdb40ddb815d27e/src/application/use-cases/ExtractApplicableCouponProducts.ts#L24)
+Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:24](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/use-cases/ExtractApplicableCouponProducts.ts#L24)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:24](ht
 
 > **asins**: `string`[]
 
-Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:26](https://github.com/itsManeka/amazing-scraper/blob/84affb9b967977c022bbaf756bdb40ddb815d27e/src/application/use-cases/ExtractApplicableCouponProducts.ts#L26)
+Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:26](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/use-cases/ExtractApplicableCouponProducts.ts#L26)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:26](ht
 
 > **expiresAt**: `string` \| `null`
 
-Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:27](https://github.com/itsManeka/amazing-scraper/blob/84affb9b967977c022bbaf756bdb40ddb815d27e/src/application/use-cases/ExtractApplicableCouponProducts.ts#L27)
+Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:27](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/use-cases/ExtractApplicableCouponProducts.ts#L27)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:27](ht
 
 > **promotionId**: `string`
 
-Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:25](https://github.com/itsManeka/amazing-scraper/blob/84affb9b967977c022bbaf756bdb40ddb815d27e/src/application/use-cases/ExtractApplicableCouponProducts.ts#L25)
+Defined in: [src/application/use-cases/ExtractApplicableCouponProducts.ts:25](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/use-cases/ExtractApplicableCouponProducts.ts#L25)
