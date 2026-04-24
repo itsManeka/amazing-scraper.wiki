@@ -8,18 +8,21 @@
 
 > **isDegradedProductPage**(`html`): `boolean`
 
-Defined in: [src/infrastructure/parsers/isDegradedProductPage.ts:18](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/infrastructure/parsers/isDegradedProductPage.ts#L18)
+Defined in: [src/infrastructure/parsers/isDegradedProductPage.ts:21](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/infrastructure/parsers/isDegradedProductPage.ts#L21)
 
 Detects if an Amazon product page HTML is degraded (missing critical data).
 
-A page is considered degraded when ALL THREE conditions are true (AND logic):
-1. Title is missing, empty, or contains only generic "Amazon.com.br" text
-2. Product title (#productTitle) is missing or empty
-3. ALL price selectors are absent from the page
+A page is considered degraded when BOTH conditions are true (AND logic):
+1. Product title (#productTitle) is missing or empty
+2. ALL price selectors are absent from the page
 
-This heuristic avoids false positives for legitimate out-of-stock pages,
-which may have title + productTitle + no prices, but should return false
-(only out-of-stock status, not a session degradation).
+Note: The <title> tag is NOT checked because anti-bot pages (CloudFront blocks)
+can have a filled <title> with the actual product name but are still degraded
+(missing #productTitle and all price elements). This heuristic avoids false
+negatives by focusing on structural absence of critical product data.
+
+This still avoids false positives for legitimate out-of-stock pages,
+which have productTitle + no prices (only one condition met).
 
 ## Parameters
 

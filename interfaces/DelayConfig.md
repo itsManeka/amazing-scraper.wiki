@@ -6,7 +6,7 @@
 
 # Interface: DelayConfig
 
-Defined in: [src/application/use-cases/ExtractCouponProducts.ts:12](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/use-cases/ExtractCouponProducts.ts#L12)
+Defined in: [src/application/use-cases/ExtractCouponProducts.ts:12](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/application/use-cases/ExtractCouponProducts.ts#L12)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/application/use-cases/ExtractCouponProducts.ts:12](https://gith
 
 > **max**: `number`
 
-Defined in: [src/application/use-cases/ExtractCouponProducts.ts:14](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/use-cases/ExtractCouponProducts.ts#L14)
+Defined in: [src/application/use-cases/ExtractCouponProducts.ts:14](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/application/use-cases/ExtractCouponProducts.ts#L14)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/application/use-cases/ExtractCouponProducts.ts:14](https://gith
 
 > **min**: `number`
 
-Defined in: [src/application/use-cases/ExtractCouponProducts.ts:13](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/use-cases/ExtractCouponProducts.ts#L13)
+Defined in: [src/application/use-cases/ExtractCouponProducts.ts:13](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/application/use-cases/ExtractCouponProducts.ts#L13)
