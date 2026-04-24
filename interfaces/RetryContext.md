@@ -6,7 +6,7 @@
 
 # Interface: RetryContext
 
-Defined in: [src/application/ports/RetryPolicy.ts:3](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/ports/RetryPolicy.ts#L3)
+Defined in: [src/application/ports/RetryPolicy.ts:3](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/ports/RetryPolicy.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/application/ports/RetryPolicy.ts:3](https://github.com/itsManek
 
 > **attempt**: `number`
 
-Defined in: [src/application/ports/RetryPolicy.ts:4](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/ports/RetryPolicy.ts#L4)
+Defined in: [src/application/ports/RetryPolicy.ts:4](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/ports/RetryPolicy.ts#L4)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/application/ports/RetryPolicy.ts:4](https://github.com/itsManek
 
 > **errorType**: [`RetryErrorType`](../type-aliases/RetryErrorType.md)
 
-Defined in: [src/application/ports/RetryPolicy.ts:7](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/ports/RetryPolicy.ts#L7)
+Defined in: [src/application/ports/RetryPolicy.ts:7](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/ports/RetryPolicy.ts#L7)
 
 ***
 
@@ -30,6 +30,6 @@ Defined in: [src/application/ports/RetryPolicy.ts:7](https://github.com/itsManek
 
 > **statusCode**: `number`
 
-Defined in: [src/application/ports/RetryPolicy.ts:6](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/ports/RetryPolicy.ts#L6)
+Defined in: [src/application/ports/RetryPolicy.ts:6](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/ports/RetryPolicy.ts#L6)
 
 HTTP status code, or 0 for network errors (no HTTP response).

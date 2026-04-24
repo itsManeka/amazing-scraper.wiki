@@ -43,6 +43,7 @@
 ## Functions
 
 - [createScraper](functions/createScraper.md)
+- [isDegradedProductPage](functions/isDegradedProductPage.md)
 - [normalizeAmazonImageUrl](functions/normalizeAmazonImageUrl.md)
 - [parseAmazonPrice](functions/parseAmazonPrice.md)
 - [toAmazonProduct](functions/toAmazonProduct.md)

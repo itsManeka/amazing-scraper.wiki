@@ -6,7 +6,7 @@
 
 # Interface: HttpClient
 
-Defined in: [src/application/ports/HttpClient.ts:23](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/ports/HttpClient.ts#L23)
+Defined in: [src/application/ports/HttpClient.ts:23](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/ports/HttpClient.ts#L23)
 
 Port for HTTP operations.
 Implementations must preserve cookies across requests within the same session.
@@ -17,7 +17,7 @@ Implementations must preserve cookies across requests within the same session.
 
 > **get**(`url`, `headers?`, `options?`): `Promise`\<[`HttpResponse`](HttpResponse.md)\>
 
-Defined in: [src/application/ports/HttpClient.ts:30](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/ports/HttpClient.ts#L30)
+Defined in: [src/application/ports/HttpClient.ts:30](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/ports/HttpClient.ts#L30)
 
 Performs a GET request.
 
@@ -51,7 +51,7 @@ Optional per-request guards (see [HttpGetOptions](HttpGetOptions.md))
 
 > **post**(`url`, `data`, `options`, `headers?`): `Promise`\<[`HttpResponse`](HttpResponse.md)\>
 
-Defined in: [src/application/ports/HttpClient.ts:43](https://github.com/itsManeka/amazing-scraper/blob/b4b1044725239088cdc11974e92ac7ad3251d1c3/src/application/ports/HttpClient.ts#L43)
+Defined in: [src/application/ports/HttpClient.ts:43](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/ports/HttpClient.ts#L43)
 
 Performs a POST request.
 
@@ -86,3 +86,40 @@ Optional request headers
 #### Returns
 
 `Promise`\<[`HttpResponse`](HttpResponse.md)\>
+
+***
+
+### resetSession()?
+
+> `optional` **resetSession**(): `void`
+
+Defined in: [src/application/ports/HttpClient.ts:74](https://github.com/itsManeka/amazing-scraper/blob/2eb29c52861627eb453c98c3a3ccbf4755bfec7e/src/application/ports/HttpClient.ts#L74)
+
+Resets the HTTP session by discarding all accumulated cookies and creating
+a fresh session state. This operation is idempotent — calling it multiple times
+in sequence has no side effects beyond the first call.
+
+This method is optional and may not be implemented by all HttpClient instances
+(e.g., custom implementations provided by consumers). Call-sites that depend on
+session recycling must check for method availability: `if (typeof client.resetSession === 'function')`
+
+#### Returns
+
+`void`
+
+#### Remarks
+
+- Called by session recycling logic to mitigate progressive session degradation
+  observed with repeated requests to Amazon (e.g., empty titles, missing price blocks).
+- Default request headers and other client configuration persist after reset.
+- Emits a log entry at INFO level with key `'HTTP session recycled'`.
+
+#### Example
+
+```typescript
+const client = createHttpClient();
+// ... perform requests ...
+if (typeof client.resetSession === 'function') {
+  client.resetSession(); // Start fresh session
+}
+```
