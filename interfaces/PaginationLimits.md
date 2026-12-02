@@ -6,15 +6,15 @@
 
 # Interface: PaginationLimits
 
-Defined in: [src/application/use-cases/ExtractCouponProducts.ts:17](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/application/use-cases/ExtractCouponProducts.ts#L17)
+Defined in: [src/application/use-cases/ExtractCouponProducts.ts:17](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/application/use-cases/ExtractCouponProducts.ts#L17)
 
 ## Properties
 
 ### maxPages?
 
-> `optional` **maxPages**: `number`
+> `optional` **maxPages?**: `number`
 
-Defined in: [src/application/use-cases/ExtractCouponProducts.ts:21](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/application/use-cases/ExtractCouponProducts.ts#L21)
+Defined in: [src/application/use-cases/ExtractCouponProducts.ts:21](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/application/use-cases/ExtractCouponProducts.ts#L21)
 
 Maximum number of pagination requests before stopping (default: 500).
 
@@ -22,8 +22,8 @@ Maximum number of pagination requests before stopping (default: 500).
 
 ### maxProducts?
 
-> `optional` **maxProducts**: `number`
+> `optional` **maxProducts?**: `number`
 
-Defined in: [src/application/use-cases/ExtractCouponProducts.ts:19](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/application/use-cases/ExtractCouponProducts.ts#L19)
+Defined in: [src/application/use-cases/ExtractCouponProducts.ts:19](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/application/use-cases/ExtractCouponProducts.ts#L19)
 
 Maximum number of unique products to collect before stopping (default: 1000).

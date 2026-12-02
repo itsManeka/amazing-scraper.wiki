@@ -6,7 +6,7 @@
 
 # Class: ScraperError
 
-Defined in: [src/domain/errors/ScraperError.ts:20](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/domain/errors/ScraperError.ts#L20)
+Defined in: [src/domain/errors/ScraperError.ts:20](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/domain/errors/ScraperError.ts#L20)
 
 Domain error thrown during the scraping pipeline.
 `code` identifies the failure type; `context` carries optional diagnostic data.
@@ -22,7 +22,7 @@ Domain error thrown during the scraping pipeline.
 
 > **new ScraperError**(`code`, `context?`, `options?`): `ScraperError`
 
-Defined in: [src/domain/errors/ScraperError.ts:24](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/domain/errors/ScraperError.ts#L24)
+Defined in: [src/domain/errors/ScraperError.ts:24](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/domain/errors/ScraperError.ts#L24)
 
 #### Parameters
 
@@ -52,15 +52,15 @@ Defined in: [src/domain/errors/ScraperError.ts:24](https://github.com/itsManeka/
 
 > `readonly` **code**: [`ScraperErrorCode`](../type-aliases/ScraperErrorCode.md)
 
-Defined in: [src/domain/errors/ScraperError.ts:25](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/domain/errors/ScraperError.ts#L25)
+Defined in: [src/domain/errors/ScraperError.ts:25](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/domain/errors/ScraperError.ts#L25)
 
 ***
 
 ### context?
 
-> `readonly` `optional` **context**: `Record`\<`string`, `unknown`\>
+> `readonly` `optional` **context?**: `Record`\<`string`, `unknown`\>
 
-Defined in: [src/domain/errors/ScraperError.ts:26](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/domain/errors/ScraperError.ts#L26)
+Defined in: [src/domain/errors/ScraperError.ts:26](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/domain/errors/ScraperError.ts#L26)
 
 ***
 
@@ -92,13 +92,13 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 > `readonly` **retryable**: `boolean`
 
-Defined in: [src/domain/errors/ScraperError.ts:21](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/domain/errors/ScraperError.ts#L21)
+Defined in: [src/domain/errors/ScraperError.ts:21](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/domain/errors/ScraperError.ts#L21)
 
 ***
 
 ### stack?
 
-> `optional` **stack**: `string`
+> `optional` **stack?**: `string`
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 
@@ -110,9 +110,9 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 
 ### suggestedCooldownMs?
 
-> `readonly` `optional` **suggestedCooldownMs**: `number`
+> `readonly` `optional` **suggestedCooldownMs?**: `number`
 
-Defined in: [src/domain/errors/ScraperError.ts:22](https://github.com/itsManeka/amazing-scraper/blob/81df4d93c44cb49921fab9bb3e07769372878b25/src/domain/errors/ScraperError.ts#L22)
+Defined in: [src/domain/errors/ScraperError.ts:22](https://github.com/itsManeka/amazing-scraper/blob/cde3c7abd74e76be913d9a2f1355afea10bf87d9/src/domain/errors/ScraperError.ts#L22)
 
 ***
 
