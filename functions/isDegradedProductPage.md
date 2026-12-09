@@ -8,7 +8,7 @@
 
 > **isDegradedProductPage**(`html`): `boolean`
 
-Defined in: [src/infrastructure/parsers/isDegradedProductPage.ts:21](https://github.com/itsManeka/amazing-scraper/blob/d2317a141baa85e1f953873a01696e48b6c033d3/src/infrastructure/parsers/isDegradedProductPage.ts#L21)
+Defined in: [src/infrastructure/parsers/isDegradedProductPage.ts:21](https://github.com/itsManeka/amazing-scraper/blob/483741d5c8ed5a1e21823f2d535075c29852e74e/src/infrastructure/parsers/isDegradedProductPage.ts#L21)
 
 Detects if an Amazon product page HTML is degraded (missing critical data).
 
