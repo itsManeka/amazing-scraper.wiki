@@ -8,7 +8,7 @@
 
 > **normalizeAmazonImageUrl**(`url`): `string`
 
-Defined in: [src/infrastructure/parsers/normalizeAmazonImageUrl.ts:9](https://github.com/itsManeka/amazing-scraper/blob/483741d5c8ed5a1e21823f2d535075c29852e74e/src/infrastructure/parsers/normalizeAmazonImageUrl.ts#L9)
+Defined in: [src/infrastructure/parsers/normalizeAmazonImageUrl.ts:9](https://github.com/itsManeka/amazing-scraper/blob/38067dc0456d9768a5ad6943add47185dab5a913/src/infrastructure/parsers/normalizeAmazonImageUrl.ts#L9)
 
 Normalises an Amazon product image URL to the `._SL500_` size suffix.
 
